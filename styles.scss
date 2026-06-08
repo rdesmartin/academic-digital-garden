@@ -4,3 +4,34 @@
 @import "../_sass/normalize";
 @import "../_sass/code";
 @import "../_sass/style";
+
+/* ── Custom themes overrides ────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&display=swap');
+
+:root {
+  --bg: #0d0d0d;
+  --text: #e8e6e0;
+  --text-muted: #5a5a52;
+  --link: #a0c8a0;
+}
+
+body {
+  font-family: 'Source Code Pro', monospace;
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
+}
+
+.site-header, nav {
+  background: var(--bg);
+  border-color: var(--text-muted);
+}
+
+h1, h2, h3 {
+  font-family: 'Source Code Pro', monospace;
+  font-weight: 700;
+}
